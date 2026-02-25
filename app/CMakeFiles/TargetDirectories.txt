@@ -1,0 +1,7 @@
+C:/Users/engle/dev/projects/SnipOCR/app/CMakeFiles/SnipOCR.dir
+C:/Users/engle/dev/projects/SnipOCR/app/CMakeFiles/edit_cache.dir
+C:/Users/engle/dev/projects/SnipOCR/app/CMakeFiles/rebuild_cache.dir
+C:/Users/engle/dev/projects/SnipOCR/app/CMakeFiles/list_install_components.dir
+C:/Users/engle/dev/projects/SnipOCR/app/CMakeFiles/install.dir
+C:/Users/engle/dev/projects/SnipOCR/app/CMakeFiles/install/local.dir
+C:/Users/engle/dev/projects/SnipOCR/app/CMakeFiles/install/strip.dir
